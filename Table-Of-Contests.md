@@ -1,5 +1,3 @@
-# ENGINEERING EXPLORATION
-## Student Information
 |Sr No.|Students Name| Students USN|
 |----|-------------|-------------|
 |1| Nidhi|01FE21BEC298|
