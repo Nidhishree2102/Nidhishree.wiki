@@ -1,5 +1,5 @@
 # **Engineering Exploration**
-## **Cource Project Data**
+## **Course Project Data**
 ### Students Information 
 **Welcome To EE Project**
 
