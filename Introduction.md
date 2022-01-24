@@ -1,10 +1,10 @@
 # **Engineering Exploration**
 ## **Course Project Data**
 ### Students Information 
-**Welcome To EE Project**
+**Welcome To Engineering Exploration Project**
 
-![](https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=730&crop=1)
+![](https://nevonprojects.com/wp-content/uploads/2021/04/nevon-fire-fighter-drone-sm.jpg)
 
-1. Student Roll No: 1661
-2. Student USN: 01fe21bec298
-3. Student DOB: 21/02/2002
+|SL.No|Name|USN|DOB|
+|-----|----|---|---|
+|1.|Nidhishree V M|01fe21bec298|21-02-2002|
